@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+        135deg,
+        #ff758c,
+        #ff7eb3,
+        #7b8cff,
+        #45caff
+    );
+    background-size: 300% 300%;
+    animation: gradientMove 10s ease infinite;
+    padding: 20px;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+}
+
+h1 {
+    color: white;
+    font-size: 36px;
+    margin-bottom: 10px;
+    text-shadow: 2px 3px 8px rgba(0,0,0,0.15);
+}
+
+.subtitle {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.quote-box {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 45px 35px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.18);
+}
+
+.quote-icon {
+    font-size: 65px;
+    color: #ff758c;
+    line-height: 1;
+}
+
+#quote {
+    font-size: 23px;
+    color: #333;
+    line-height: 1.7;
+    margin: 20px 0;
+}
+
+#author {
+    color: #777;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+button {
+    border: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#new-quote {
+    color: white;
+    background: linear-gradient(135deg, #ff758c, #7b8cff);
+}
+
+#new-quote:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(123,140,255,0.35);
+}
+
+.footer {
+    color: white;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+@media (max-width: 500px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .quote-box {
+        padding: 35px 22px;
+    }
+
+    #quote {
+        font-size: 19px;
+    }
+}
+.action-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-top:18px;
+    flex-wrap:wrap;
+}
+#copy-quote{
+    background:#222;
+    color:white;
+
+}
+#share-quote{
+    background:#25D366;
+    color:white;
+}
+.action-buttons button:hover{
+    transform: translateY(-3px);
+    opacity:0.9;
+}
